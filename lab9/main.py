@@ -1,6 +1,4 @@
-
 import math
-
 
 # Функция для анализа записи, принимает уровни шума и заданный порог
 def analyze(levels, threshold):
